@@ -10,6 +10,7 @@ public class WaveData
     public int distantEnimies;
     public float rate;
     public bool isBossWave;   
+}
 
 public class WaveSpawner : MonoBehaviour, IDataPersistence
 {
@@ -149,5 +150,3 @@ public class WaveSpawner : MonoBehaviour, IDataPersistence
     public void LoadData(GameData data) => nextWave = data.arenaWaveIndex;
     public void SaveData(ref GameData data) => data.arenaWaveIndex = nextWave;
 }   
-}
-
