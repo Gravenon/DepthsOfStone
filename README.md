@@ -52,5 +52,6 @@
 ![Boss fight](docs/images/boss.png)
 
 ## Downloads 
-- [Download for macOS](https://github.com/Gravenon/DepthsOfStone/releases/tag/v0.1.0)
+- [Download for macOS](https://github.com/Gravenon/DepthsOfStone/releases/tag/mac-v0.1.0)
+- [Download for windows](https://github.com/Gravenon/DepthsOfStone/releases/tag/win-v0.1.0)
 
